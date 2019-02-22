@@ -108,7 +108,7 @@ $ pyenv deactivate
 - 기준은 평면 상에서 선형으로 표현될 수도 있고, 비선형으로 표현될 수도 있다.
 - 기준을 판별 함수(Decision Function)라 부른다.
 
-![default](https://media.oss.navercorp.com/user/12642/files/7a2f5e10-17ef-11e9-9cd1-fc32320cd2ca)
+![default](https://user-images.githubusercontent.com/37106318/53215514-53c52700-3694-11e9-9616-cd42c1cd374a.png)
 
 #### Linear Classification
 
